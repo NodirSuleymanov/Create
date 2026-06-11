@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvDialogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#3B5BDB"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/etAnswer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="To'g'ri javob"
+        android:padding="10dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <Spinner
+        android:id="@+id/spinnerTf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginTop="4dp"/>
+
+    <EditText
+        android:id="@+id/etScore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ball (masalan: 1)"
+        android:inputType="numberDecimal"
+        android:text="1"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <EditText
+        android:id="@+id/etHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Izoh (ixtiyoriy)"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:background="@android:drawable/edit_text"/>
+
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nazorat Ishi Tekshiruvchi</string>
+    <string-array name="tf_options">
+        <item>True</item>
+        <item>False</item>
+        <item>Not Given</item>
+    </string-array>
+</resources>
